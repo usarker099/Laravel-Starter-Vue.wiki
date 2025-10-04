@@ -4,7 +4,7 @@ Welcome to the Laravel-Starter-Vue wiki!
 # Laravel Starter - Vue - Boilerplate
 
 A modern admin dashboard built with Laravel, Vue.js, Inertia, DaisyUI, and Spatie Permission for role-based access control. To Speed Up your project, Download and dive into Development.
-
+<img width="901" height="931" alt="screenshot20251005002219" src="https://github.com/user-attachments/assets/5ba1444b-e9a1-4620-9933-2c929e2d43f9" />
 ## Features - Out Of box you are getting:
 
 - User authentication and management
@@ -15,6 +15,8 @@ A modern admin dashboard built with Laravel, Vue.js, Inertia, DaisyUI, and Spati
 - All DaisyUI 35 theme Change Ability
 - A simple SideBar and Navbar = Admin Dashboard.
 
+<img width="1257" height="931" alt="screenshot20251005002751" src="https://github.com/user-attachments/assets/4771d096-1342-4516-aed5-084d2578f78e" />
+<img width="540" height="457" alt="screenshot20251005002942" src="https://github.com/user-attachments/assets/0fdd44a3-d8c1-4f59-9e98-a618709eb561" />
 
 ## Tech Stack
 
@@ -24,12 +26,16 @@ A modern admin dashboard built with Laravel, Vue.js, Inertia, DaisyUI, and Spati
 - **Auth & Permissions**: Spatie Laravel Permission, jetstream
 - **Database**: MySQL/PostgreSQL
 
+
+
 ## Installation
 
 1. Clone the repo:
    ```
    git clone https://github.com/usarker099/Laravel-Starter-Vue.git
    cd myapp
+
+
    ```
 
 2. Install dependencies:
